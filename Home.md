@@ -1,4 +1,4 @@
-Welcome to the [GitPoint](https://github.com/gitpoint/git-point) development wiki! 
+Welcome to the [GitPoint](https://github.com/gitpoint/git-point) development wiki!
 
 You'll find here information about GitPoint's development, internals, and any other helpful information to get you started.
 
@@ -17,5 +17,3 @@ You'll find here information about GitPoint's development, internals, and any ot
 
 * Add more instructions for Styled Components
 * Global state management: Our Redux architecture explained
-
-

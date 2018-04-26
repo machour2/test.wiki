@@ -10,14 +10,11 @@ Let's say we have a component like
 class TheComponent extends React.Component {
   foo = name => {
     return `the ${name}`;
-  }
+  };
   render() {
-    return(
+    return (
       <View>
-        {
-          this.props.isOpen &&
-          <Bar>Foo</Bar>
-        }
+        {this.props.isOpen && <Bar>Foo</Bar>}
         <Text>{this.props.name}</Text>
         <Text>{this.foo()}</Text>
       </View>
@@ -27,9 +24,10 @@ class TheComponent extends React.Component {
 ```
 
 We would expect a couple of scenarios that test:
-1. `the component should render the Bar component when isOpen is truthy`
-2. `the component should not render the Bar component when isOpen is falsy`
-3. `the method foo should return 'the NAME'`
+
+1.  `the component should render the Bar component when isOpen is truthy`
+2.  `the component should not render the Bar component when isOpen is falsy`
+3.  `the method foo should return 'the NAME'`
 
 As you can see, we didn't include a scenario that says something like `the component should render the name prop`, that's because testing that scenario will be like testing if React works. So please, avoid that kind of tests.
 
@@ -75,8 +73,8 @@ describe('<TheComponent />', () => { // Usually, is the name of the component.
 
 ## Considerations
 
-1. Try to always use `shallow` instead of `render`, it's faster and only renders your component 1 level deep (real unit tests)
-2. Use the `defaultProps` object so you don't have to write all the props for each test
-3. Try to not nest `describe` blocks unless it's absolutely necessary
-4. Don't test unecessary stuff like we mentioned above
-5. Every `it` must start with `should...` to keep things consistent
+1.  Try to always use `shallow` instead of `render`, it's faster and only renders your component 1 level deep (real unit tests)
+2.  Use the `defaultProps` object so you don't have to write all the props for each test
+3.  Try to not nest `describe` blocks unless it's absolutely necessary
+4.  Don't test unecessary stuff like we mentioned above
+5.  Every `it` must start with `should...` to keep things consistent
