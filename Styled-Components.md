@@ -4,4 +4,4 @@ You can read about [why](https://github.com/gitpoint/git-point/issues/480) this 
 
 ### Todo
 
-Add some guidelines. (cc @chinesedfan)
+Add some guidelines, dos and dont's..
