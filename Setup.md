@@ -1,19 +1,57 @@
-1. Fork the repo
-2. Clone your fork
-3. Make a branch for your feature or bug fix
-4. Follow the [React Native Guide](https://facebook.github.io/react-native/docs/getting-started.html) for learning how to get started with building a project with native iOS code (a Mac is required)
-5. The `CLIENT_ID` and `CLIENT_SECRET` in `api/index.js` are for development purposes and do not represent the actual application keys. Feel free to use them or use a new set of keys by creating an [OAuth application](https://github.com/settings/applications/new) of your own.
-    - Set the "Authorization callback URL" to `gitpoint://welcome`.
-6. `yarn` to install dependencies
-7. `yarn run link` to link react-native dependencies
-8. Use one of the following commands depending on the target platform:
-    - `yarn start:ios` to start the packager and run the app in the iOS simulator (`yarn start:ios:logger` will boot the application with [redux-logger](https://github.com/evgenyrodionov/redux-logger))
-    - `yarn start:android` to start the packager and run the app in the the Android device/emulator (`yarn start:android:logger` will boot the application with [redux-logger](https://github.com/evgenyrodionov/redux-logger))
-9. Work your magic! Run the app on an [actual device](https://facebook.github.io/react-native/docs/running-on-device.html) as well to test your feature/fix.
-10. Add yourself to the [contributor's list](https://github.com/gitpoint/git-point/blob/master/CONTRIBUTORS.md) by doing `yarn contributors:add`
-11. Commit your changes with a message following the [Angular commit conventions](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines)
-    - [Commitizen](https://github.com/commitizen/cz-cli) works with this repo. You can install the CLI globally (`yarn global add commitizen`) where you can then create formatted commit messages with `git cz` by filling out a few required fields
-12. Push your branch to your fork
-13. Create a pull request from your branch on your fork to `master` on this repo
-14. If your PR changes any UI or styling, **add screenshots** of all the components and screens you've modified **before and after** your changes. We can't approve your PR unless you have those screenshots _and_ we've tested it locally on our simulators/device
-15. Have your branch get merged in! :star2:
+This section will help you set up your local environment and start working on GitPoint!
+
+### Setting up your fork
+
+1. Fork the GitPoint repository on GitHub
+2. Clone your fork locally:
+```sh
+git clone git@github.com:yourusername/git-point.git
+```
+3. Add the upstream
+```sh
+git remote add upstream git@github.com:gitpoint/git-point.git
+```
+4. Sync and merge from upstream
+When a change is made in GitPoint repository, here's how to sync your fork:
+```sh
+git fetch upstream
+git merge upstream/master
+```
+
+### Running GitPoint
+
+Install & link the dependencies:
+
+```bash
+yarn             # install dependencies
+yarn run link    # link react-native dependencies
+```
+
+You can then run the app either on iOS or Android, with or without the Redux Logger or Reactotron.
+
+| Command | Description |
+| ------- | ----------- |
+| yarn start | Runs the RN packager |
+| yarn start:ios | Runs the RN packager & build and runs in the iOS simulator |
+| yarn start:ios:logger | Same as `yarn start:ios` + boots the application with [redux-logger](https://github.com/evgenyrodionov/redux-logger) |
+| yarn start:ios:tron | Same as `yarn start:ios` + boots the application with [Reactotron](https://github.com/infinitered/reactotron) |
+
+In all of the above, you can replace `ios` by `android` to run the application on the Android platform.
+
+### Troubleshooting
+
+If you happen to see an error like below when you try to run the application:
+
+```
+error: bundling: UnableToResolveError: Unable to resolve module `config` from `/Users/frankdilo/projects/git-point/App.js`: Module does not exist in the module map or in these directories:
+  /Users/{user}/projects/git-point/node_modules
+```
+
+1. Please try running `yarn start -- --reset-cache` and then `yarn run ios` in a separate terminal window
+2. If that doesn't solve it, try the following commands:
+    - Clear watchman watches: `watchman watch-del-all`.
+    - Delete the `node_modules` folder: `rm -rf node_modules && yarn`.
+    - Reset packager cache: `rm -fr $TMPDIR/react-*` or `yarn start -- --reset-cache`.
+3. If that sill doesn't solve it, please open an issue so we can figure out why it's not working for you
+
+
