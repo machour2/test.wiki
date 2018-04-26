@@ -7,7 +7,7 @@ You'll find here information about GitPoint's development, internals, and any ot
 * [Setup](Setup): Setting up your fork and running the app
 * Styled Components: Rules to follow when using SC
 * Global state management: Our Redux architecture explained
-* I18N: How to internationalize the application
+* [I18n](I18N): How to internationalize the application
 * Testing: How to test your changes
 
 
