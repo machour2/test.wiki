@@ -1,5 +1,5 @@
 * [Setup](Setup)
-* [Workink on a PR](Working-on-a-PR)
+* [Working on a PR](Working-on-a-PR)
 
 #### Topics
 
