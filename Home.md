@@ -2,8 +2,6 @@ Welcome to the [GitPoint](https://github.com/gitpoint/git-point) development wik
 
 You'll find here information about GitPoint's development, internals, and any other helpful information to get you started.
 
-Our team is usually available on [gitter](https://gitter.im/git-point) should you face any trouble - join us!
-
 ## Table Of Contents
 
 * [Setup](Setup): Setting up your fork and running the app
