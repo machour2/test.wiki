@@ -59,4 +59,8 @@ error: bundling: UnableToResolveError: Unable to resolve module `config` from `/
     - Reset packager cache: `rm -fr $TMPDIR/react-*` or `yarn start -- --reset-cache`.
 3. If that sill doesn't solve it, please open an issue so we can figure out why it's not working for you
 
+### oAuth keys
 
+The `CLIENT_ID` and `CLIENT_SECRET` defined in `api/index.js` are for development purposes only and do not represent the actual application keys. 
+
+Feel free to use them or use a new set of keys by creating an [OAuth application](https://github.com/settings/applications/new) of your own.
