@@ -6,7 +6,7 @@ Our team is usually available on [gitter](https://gitter.im/git-point) should yo
 
 ## Table Of Contents
 
-* [Setup](Setup.md): Setting up your fork and running the app
+* [Setup](Setup): Setting up your fork and running the app
 * Styled Components: Rules to follow when using SC
 * Global state management: Our Redux architecture explained
 * I18N: How to internationalize the application
