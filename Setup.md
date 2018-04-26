@@ -1,5 +1,10 @@
 This section will help you set up your local environment and start working on GitPoint!
 
+If this is your first experience with React Native, we recommend that you go through [React Native Guide](https://facebook.github.io/react-native/docs/getting-started.html) to get more information about this environment.
+
+_Do not hesitate to let us know if you face any difficulties, we all started one day, and we will be more than happy to set you on the right track! :heart:_
+
+
 ### Setting up your fork
 
 1. Fork the GitPoint repository on GitHub
